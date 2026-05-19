@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#050505"> <TextView
+        android:text="GOKHAN HALDAN"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#00FF41"
+        android:fontFamily="monospace"
+        android:layout_gravity="center_horizontal"
+        android:shadowColor="#004400"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="20"
+        android:letterSpacing="0.1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="internetsiz ve paketsiz bluetooth temelli mesajlaşma uygulaması"
+        android:textSize="12sp"
+        android:textColor="#008F11"
+        android:fontFamily="monospace"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"
+        android:alpha="0.7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#111111"
+        android:padding="12dp"
+        android:layout_marginBottom="15dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:text="SECURE PIN ::"
+            android:textColor="#FF9800"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:textSize="14sp"
+            android:layout_marginEnd="15dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/pinInput"
+            android:text="1234"
+            android:inputType="numberPassword"
+            android:textColor="#FFFFFF"
+            android:background="@null" 
+            android:hint="****"
+            android:textColorHint="#333333"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <TextView
+        android:text="--- LIVE DATA STREAM ---"
+        android:textColor="#004400"
+        android:textSize="10sp"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#000000"
+        android:padding="15dp"
+        android:scrollbars="vertical"
+        android:fadeScrollbars="false">
+
+        <TextView
+            android:id="@+id/logView"
+            android:text="> System Initialized...\n> Protocol: Bluetooth LE\n> Waiting for signals..."
+            android:textColor="#00FF41"
+            android:fontFamily="monospace"
+            android:textSize="13sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#222222"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="15dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/messageInput"
+            android:hint="Komut girin..."
+            android:textColorHint="#444444"
+            android:textColor="#FFFFFF"
+            android:fontFamily="monospace"
+            android:background="#111111"
+            android:padding="15dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="10dp"/>
+
+        <Button
+            android:id="@+id/btnBroadcast"
+            android:text="SEND"
+            android:backgroundTint="#008F11"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:textSize="16sp"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"/> </LinearLayout>
+
+</LinearLayout>
